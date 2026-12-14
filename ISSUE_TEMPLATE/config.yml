@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas (Discussions)
+    url: https://github.com/Junkyard-robotics/Junkyard-library/discussions
+    about: Ask how to use the library or biomimicry, propose ideas, show what you built.
+  - name: Using the library from an AI agent
+    url: https://github.com/Junkyard-robotics/Junkyard-library/blob/main/docs/agents.md
+    about: MCP server, command line, Python and static files.
