@@ -1,0 +1,53 @@
+name: Mechanism request
+description: 'I need a mechanism that does X: describe a motion the library does not cover yet.'
+title: "[Mechanism]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the motion you need, not the mechanism you think solves it. Please search first:
+        `uv run junkyard search "your need in plain words"` or the [site](https://junkyard-robotics.github.io/Junkyard-library/mechanisms/).
+        This template is meant for [Junkyard-library](https://github.com/Junkyard-robotics/Junkyard-library).
+  - type: textarea
+    id: need
+    attributes:
+      label: What should it do
+      description: One or two sentences, in plain words.
+      placeholder: Turn a continuous rotation into a back-and-forth push with a pause at each end.
+    validations:
+      required: true
+  - type: input
+    id: input_motion
+    attributes:
+      label: Input motion
+      description: What drives it (rotation, straight line, oscillation, a spring, a tendon...).
+    validations:
+      required: true
+  - type: input
+    id: output_motion
+    attributes:
+      label: Output motion
+      description: What should come out (rotation, straight line, a traced path, intermittent steps, a grip...).
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Numbers and constraints
+      description: Stroke, ratio, dwell, size envelope, number of parts, compliant or not. Leave empty if unknown.
+  - type: textarea
+    id: search
+    attributes:
+      label: What you tried
+      description: The search you ran and what came back (ids and `match`), or why the closest mechanism does not fit.
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference
+      description: A name, a textbook or paper reference, a sketch or a link, if you have one. Only attach images you have the right to share.
+  - type: textarea
+    id: use
+    attributes:
+      label: What it is for
+      description: Optional. The robot or device it would go into.
